@@ -3,6 +3,7 @@
 <img src="assets/hero.svg" width="100%" alt="Muhammad Ali Sheikh. Full-stack and AI developer. Lahore, Pakistan.">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/muhammadalisheikhbd)
+[![Live app](https://img.shields.io/badge/Live%20app-2563EB?style=for-the-badge)](https://incidentlenz-app.onrender.com)
 [![Email](https://img.shields.io/badge/Email-16A6A3?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ali.sheikh.dev@gmail.com)
 [![Repositories](https://img.shields.io/badge/Repositories-173B65?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alisheikh55209-png?tab=repositories)
 
@@ -10,14 +11,14 @@
 
 </div>
 
-**I build complete products: the app, the API, the database and the machine learning behind them.** I am a final-year BS Information Engineering Technology student at the University of Lahore, and right now I am building IncidentLenz, which finds unusual events in software logs.
+**I build complete products: the app, the API, the database and the machine learning behind them.** I am a final-year BS Information Engineering Technology student at the University of Lahore, and I built **[IncidentLenz](https://incidentlenz-app.onrender.com)** with a teammate: it finds unusual events in software logs, and it is live.
 
 ## What I build
 
 | Area | Work |
 |---|---|
 | **Full-stack products** | [IncidentLenz](#final-year-project-incidentlenz): a Flutter app for web and Android, a FastAPI service and a PostgreSQL database, in a team of two |
-| **Machine learning** | A random forest and an LSTM for log anomaly detection, compared with a simple baseline on locked test data |
+| **Machine learning** | A random forest and an LSTM for log anomaly detection, compared with two keyword baselines on locked test data |
 | **Backend and monitoring** | A Flask [server health monitor](https://github.com/alisheikh55209-png/sna-monitor) with a JSON API, alerts, history and 24 automated tests |
 | **Infrastructure security** | Firewall, SSH, Fail2ban and network policy [hardening](https://github.com/alisheikh55209-png/MultiSite-HA-Platform/blob/main/SECURITY.md) for a Kubernetes platform |
 | **Web front ends** | Dashboards and sites with React, Next.js, TypeScript and Tailwind CSS |
@@ -26,7 +27,9 @@
 
 **AI based software log anomaly detection and incident response system**
 
-<img src="assets/incidentlenz-app.svg" width="100%" alt="The IncidentLenz dashboard on the web and the app on a phone">
+<a href="https://incidentlenz-app.onrender.com"><img src="assets/incidentlenz-app.svg" width="100%" alt="The IncidentLenz dashboard on the web and the app on a phone"></a>
+
+**[Open the live app](https://incidentlenz-app.onrender.com)**. Anyone can request an account, and an administrator approves it.
 
 When software fails, the evidence is buried in the logs. IncidentLenz reads a log file, finds the unusual blocks, and recommends one first action for each, with the reason. A developer makes every decision, and the system never runs a command on a server.
 
@@ -35,19 +38,27 @@ When software fails, the evidence is buried in the logs. IncidentLenz reads a lo
 | Part | What I am building it with |
 |---|---|
 | **App** | Flutter for web and Android: dashboard, incidents, log search, analytics |
-| **API** | FastAPI with token sign-in, Argon2 password hashes and invitation-only accounts |
-| **Detection** | Drain log templates, then a random forest and an LSTM compared with a keyword baseline |
+| **API** | FastAPI with token sign-in, Argon2 password hashes and accounts that an administrator approves |
+| **Detection** | Drain log templates, then a random forest and an LSTM compared with keyword baselines |
 | **Explanation** | Shows which log templates raised a score, so a result can be checked |
 | **Recommendation** | A rule table gives the official action. A language model can add an independent second opinion |
+| **Hosting** | Live over HTTPS on Render, with the database on Supabase |
 | **Data** | PostgreSQL with row level security and a stored history of every decision |
 
 ### Results
 
-<img src="assets/incidentlenz-results.svg" width="100%" alt="F1 on locked test data: keyword baseline 0.146, LSTM 0.997, random forest 0.998">
+<img src="assets/incidentlenz-results.svg" width="100%" alt="F1 on locked test data: keyword baseline version 1 0.146, version 2 0.706, LSTM 0.997, random forest 0.998">
 
-The test data was locked before any tuning. On the harder part of it, log sequences that never appear in training, the random forest scores **0.993** and the LSTM **0.986**. These results are for one benchmark log format.
+| Model | F1 | F1 on unseen sequences | Accuracy |
+|---|:--:|:--:|:--:|
+| Keyword baseline, version 1 | 0.146 | 0.381 | 77.11% |
+| Keyword baseline, version 2 | 0.706 | 0.582 | 98.65% |
+| LSTM | 0.997 | 0.986 | 99.98% |
+| **Random forest (in use)** | **0.998** | **0.993** | **99.99%** |
 
-<sub>Screenshots use test data. Team of two, in active development. The repository is private for now.</sub>
+The test data was locked before any tuning. Unseen sequences are the harder part of it, because they never appear in training. Anomalies are rare, so accuracy looks high even for a weak model, and I compare the models by F1. These results are for one benchmark log format.
+
+<sub>Screenshots use test data. Team of two, in active development. The source code is private for now.</sub>
 
 ## More projects
 
@@ -84,7 +95,7 @@ I speak English, Urdu and Punjabi.
 | **Web and mobile** | React · Next.js · Tailwind CSS · Flutter |
 | **Data and AI** | scikit-learn · PyTorch · TensorFlow/Keras · pandas · LLM integration |
 | **Databases** | PostgreSQL · Supabase · MySQL |
-| **Systems** | Linux · Git · K3s/Kubernetes · UFW · Fail2ban |
+| **Systems** | Linux · Git · Render · K3s/Kubernetes · UFW · Fail2ban |
 | **Learning** | AWS · Docker · MongoDB · threat modeling |
 
 ## Education
