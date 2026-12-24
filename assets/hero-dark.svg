@@ -9,11 +9,15 @@ text{font-family:Inter,"Segoe UI",-apple-system,Helvetica,Arial,sans-serif}
 @keyframes t{0%{fill:#2BC4BF}9%,100%{fill:#34506E}}
 @keyframes b{0%,60%{fill:#FFB454}75%,99%{fill:#34506E}100%{fill:#FFB454}}
 @keyframes l{0%{transform:translateX(0);opacity:1}90%{transform:translateX(1080px);opacity:1}94%{transform:translateX(1080px);opacity:0}95%{transform:translateX(0);opacity:0}100%{transform:translateX(0);opacity:1}}
-@media (prefers-reduced-motion:reduce){.t,.b,.l{animation:none}.l{opacity:0}}
+.w{opacity:0;animation:w 12s ease-in-out infinite}.w0{opacity:1;animation-delay:-.6s}.w1{animation-delay:3.4s}.w2{animation-delay:7.4s}
+@keyframes w{0%{opacity:0;transform:translateY(14px)}4%,30%{opacity:1;transform:translateY(0)}33.3%,100%{opacity:0;transform:translateY(-14px)}}
+@media (prefers-reduced-motion:reduce){.t,.b,.l,.w{animation:none}.l{opacity:0}}
 </style>
 <rect x="1" y="1" width="1198" height="368" rx="22" fill="#0E1B2C" stroke="#22364F" stroke-width="2"/>
 <text x="58" y="118" font-size="80" font-weight="700" letter-spacing="-2.4" fill="#F2F7FC">Muhammad Ali Sheikh</text>
-<text x="61" y="178" font-size="35" fill="#9DB4CC">Full-stack and AI developer. Lahore, Pakistan.</text>
+<text class="w w0" x="61" y="178" font-size="35" fill="#9DB4CC">Full-stack and AI developer. Lahore, Pakistan.</text>
+<text class="w w1" x="61" y="178" font-size="35" fill="#9DB4CC">Python, TypeScript, Flutter and SQL.</text>
+<text class="w w2" x="61" y="178" font-size="35" fill="#9DB4CC">Now building IncidentLenz, my final year project.</text>
 <rect class="t" style="animation-delay:-9.00s" x="57.5" y="281.0" width="5" height="22" rx="2.5"/>
 <rect class="t" style="animation-delay:-8.91s" x="69.5" y="283.0" width="5" height="18" rx="2.5"/>
 <rect class="t" style="animation-delay:-8.82s" x="81.5" y="279.0" width="5" height="26" rx="2.5"/>

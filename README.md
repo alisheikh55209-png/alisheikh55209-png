@@ -9,7 +9,7 @@
 [![Email](https://img.shields.io/badge/Email-16A6A3?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ali.sheikh.dev@gmail.com)
 [![Repositories](https://img.shields.io/badge/Repositories-173B65?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alisheikh55209-png?tab=repositories)
 
-**[Projects](#projects)** &nbsp;·&nbsp; **[Experience](#experience)** &nbsp;·&nbsp; **[Stack](#stack)** &nbsp;·&nbsp; **[Education](#education)** &nbsp;·&nbsp; **[Contact](#contact)**
+**[Final year project](#final-year-project-incidentlenz)** &nbsp;·&nbsp; **[Languages](#languages)** &nbsp;·&nbsp; **[Tools](#tools)** &nbsp;·&nbsp; **[Projects](#more-projects)** &nbsp;·&nbsp; **[Experience](#experience)** &nbsp;·&nbsp; **[Education](#education)** &nbsp;·&nbsp; **[Contact](#contact)**
 
 </div>
 
@@ -17,33 +17,54 @@ I build web and mobile applications from the database up, and lately the machine
 
 **Now:** building IncidentLenz, my final year project. **Open to:** software engineering internships, and backend, full-stack or applied AI roles.
 
-## Projects
+## Final year project: IncidentLenz
 
-### IncidentLenz: log anomaly detection and incident response
+**AI based software log anomaly detection and incident response system**
 
-`Flutter` `FastAPI` `PostgreSQL` `scikit-learn` `PyTorch` `Drain`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/incidentlenz-dark.svg">
+  <img src="assets/incidentlenz-light.svg" width="100%" alt="How IncidentLenz works: upload, parse, score, recommend, decide">
+</picture>
 
 When software fails, the evidence is buried in the logs. IncidentLenz reads a log file, finds the unusual blocks, and recommends one first action for each, with the reason. A developer makes every decision, and the system never runs a command on a server.
 
-```mermaid
-flowchart LR
-    A[Upload<br/>web or Android] --> B[Parse<br/>log templates]
-    B --> C[Score<br/>ML model]
-    C --> D[Recommend<br/>rules + LLM opinion]
-    D --> E[Decide<br/>a developer]
-    classDef app fill:#DCEBFA,stroke:#173B65,color:#102A43
-    classDef ai fill:#D5F2F1,stroke:#16A6A3,color:#102A43
-    class A,E app
-    class B,C,D ai
-```
+| Part | What I am building it with |
+|---|---|
+| **App** | Flutter for web and Android: dashboard, incidents, log search, analytics |
+| **API** | FastAPI with token sign-in, Argon2 password hashes and invitation-only accounts |
+| **Detection** | Drain log templates, then a random forest and an LSTM compared with a keyword baseline |
+| **Explanation** | Shows which log templates raised a score, so a result can be checked |
+| **Recommendation** | A rule table gives the official action. A language model can add an independent second opinion |
+| **Data** | PostgreSQL with row level security and a stored history of every decision |
 
-- Compares a keyword baseline, a random forest and an LSTM on test data that was locked before tuning.
-- Shows which log templates raised a score, so a result can be checked.
-- Invitation-only accounts, Argon2 password hashes, row level security and a stored history of every decision.
+<sub>Team of two, in active development. The repository is private for now.</sub>
 
-<sub>Final year project, team of two, in active development. The repository is private for now.</sub>
+## Languages
 
-### More work
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+  <img src="assets/languages-light.svg" width="100%" alt="Python, TypeScript, JavaScript, Dart, SQL, C++, Bash, HTML and CSS">
+</picture>
+
+I speak English, Urdu and Punjabi.
+
+## Tools
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg">
+  <img src="assets/tools-light.svg" width="100%" alt="A moving list of the frameworks, databases and tools I use">
+</picture>
+
+| Area | Tools |
+|---|---|
+| **Backend** | FastAPI · Django · Flask · REST APIs · token authentication |
+| **Web and mobile** | React · Next.js · Tailwind CSS · Flutter |
+| **Data and AI** | scikit-learn · PyTorch · TensorFlow/Keras · pandas · LLM integration |
+| **Databases** | PostgreSQL · Supabase · MySQL |
+| **Systems** | Linux · Git · K3s/Kubernetes · UFW · Fail2ban |
+| **Learning** | AWS · Docker · MongoDB · threat modeling |
+
+## More projects
 
 | Project | What it does | Built with |
 |---|---|---|
@@ -61,18 +82,6 @@ Previously at Cyngro, from November 2023.
 
 **BookVillage** · Support Manager / Automation Engineer · *remote, about 6 months, 2025 to 2026*<br>
 Matched subscription exports against tracking sheets to find cancellations, removed duplicate records, and audited book promotions for conflicts.
-
-## Stack
-
-| Area | Tools |
-|---|---|
-| **Languages** | Python · TypeScript · JavaScript · Dart · SQL · C++ · Bash |
-| **Backend** | FastAPI · Django · Flask · REST APIs · token authentication |
-| **Web and mobile** | React · Next.js · Tailwind CSS · Flutter |
-| **Data and AI** | scikit-learn · PyTorch · TensorFlow/Keras · pandas · LLM integration |
-| **Databases** | PostgreSQL · Supabase · MySQL |
-| **Systems** | Linux · Git · K3s/Kubernetes · UFW · Fail2ban |
-| **Learning** | AWS · Docker · MongoDB · threat modeling |
 
 ## Education
 
