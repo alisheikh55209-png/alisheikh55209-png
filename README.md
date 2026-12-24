@@ -6,23 +6,21 @@
 [![Email](https://img.shields.io/badge/Email-16A6A3?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ali.sheikh.dev@gmail.com)
 [![Repositories](https://img.shields.io/badge/Repositories-173B65?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alisheikh55209-png?tab=repositories)
 
-**[What I bring](#what-i-bring)** &nbsp;·&nbsp; **[Final year project](#final-year-project-incidentlenz)** &nbsp;·&nbsp; **[Projects](#more-projects)** &nbsp;·&nbsp; **[Experience](#experience)** &nbsp;·&nbsp; **[Skills](#languages)** &nbsp;·&nbsp; **[Contact](#contact)**
+**[What I build](#what-i-build)** &nbsp;·&nbsp; **[Final year project](#final-year-project-incidentlenz)** &nbsp;·&nbsp; **[Projects](#more-projects)** &nbsp;·&nbsp; **[Experience](#experience)** &nbsp;·&nbsp; **[Skills](#languages)** &nbsp;·&nbsp; **[Contact](#contact)**
 
 </div>
 
-**I build complete products: the app, the API, the database and the machine learning behind them.** I am a final-year BS Information Engineering Technology student at the University of Lahore, and I work in business development alongside my degree.
+**I build complete products: the app, the API, the database and the machine learning behind them.** I am a final-year BS Information Engineering Technology student at the University of Lahore, and right now I am building IncidentLenz, which finds unusual events in software logs.
 
-I am looking for a **software engineering internship** or a **backend, full-stack or applied AI role**.
+## What I build
 
-## What I bring
-
-| You need someone who can | Where I have done it |
+| Area | Work |
 |---|---|
-| **Build a product end to end** | [IncidentLenz](#final-year-project-incidentlenz): a Flutter app for web and Android, a FastAPI service and a PostgreSQL database, in a team of two |
-| **Apply machine learning honestly** | Two models compared with a simple baseline on locked test data, with the harder cases reported separately |
-| **Run and secure Linux systems** | A [server health monitor](https://github.com/alisheikh55209-png/sna-monitor) with 24 automated tests, and [security hardening](https://github.com/alisheikh55209-png/MultiSite-HA-Platform/blob/main/SECURITY.md) for a Kubernetes platform |
-| **Lead and review** | Led a [team of three](https://github.com/alisheikh55209-png/itpm-project-portfolio) through branches, pull requests and merge conflicts |
-| **Understand the business side** | Senior Business Development Manager at Techies Global |
+| **Full-stack products** | [IncidentLenz](#final-year-project-incidentlenz): a Flutter app for web and Android, a FastAPI service and a PostgreSQL database, in a team of two |
+| **Machine learning** | A random forest and an LSTM for log anomaly detection, compared with a simple baseline on locked test data |
+| **Backend and monitoring** | A Flask [server health monitor](https://github.com/alisheikh55209-png/sna-monitor) with a JSON API, alerts, history and 24 automated tests |
+| **Infrastructure security** | Firewall, SSH, Fail2ban and network policy [hardening](https://github.com/alisheikh55209-png/MultiSite-HA-Platform/blob/main/SECURITY.md) for a Kubernetes platform |
+| **Web front ends** | Dashboards and sites with React, Next.js, TypeScript and Tailwind CSS |
 
 ## Final year project: IncidentLenz
 
@@ -56,7 +54,7 @@ The test data was locked before any tuning. On the harder part of it, log sequen
 | Project | What it does | Built with |
 |---|---|---|
 | **[Server health monitor](https://github.com/alisheikh55209-png/sna-monitor)** | Watches CPU, memory, disk, services, hosts and ports on a Linux server. Raises and clears alerts, keeps history and writes health reports. Has 24 automated tests. | Python, Flask, Bash, Chart.js |
-| **[Multi-site HA platform: security hardening](https://github.com/alisheikh55209-png/MultiSite-HA-Platform)** | Took over a classmate's two-site Kubernetes platform and added a firewall, SSH hardening, Fail2ban and default-deny network policies. Original platform by [Wisam Ibrahim](https://github.com/Wisam-Ibrahim/MultiSite-HA-Platform). | K3s, UFW, Fail2ban, Bash |
+| **[Multi-site HA platform: security hardening](https://github.com/alisheikh55209-png/MultiSite-HA-Platform)** | Took over a classmate's two-site Kubernetes platform and added a firewall, SSH hardening, Fail2ban and default-deny network policies. | K3s, UFW, Fail2ban, Bash |
 | **BugIntel** <sub>private</sub> | Bug tracking dashboard with projects, developers, analytics and a 3D sign-in scene. Semester project, team of two. | Next.js, React 19, TypeScript, Django, Supabase |
 | **[SpectraAI](https://github.com/alisheikh55209-png/spectra-digital)** ([demo](https://alisheikh55209-png.github.io/spectra-digital/)) | Six-page responsive website for a fictional agency. Web programming final project. | HTML, CSS, JavaScript, Bootstrap |
 | **[Team portfolio](https://github.com/alisheikh55209-png/itpm-project-portfolio)** | Portfolio site built by a team of three. I led the team: branches, pull request reviews and merge conflicts. | HTML, CSS, JavaScript, Git |
@@ -64,11 +62,11 @@ The test data was locked before any tuning. On the harder part of it, log sequen
 
 ## Experience
 
+**BookVillage** · Automation Engineer / Support Manager · *remote, about 6 months, 2025 to 2026*<br>
+Matched subscription exports against tracking sheets to find cancellations, removed duplicate records, and audited book promotions for conflicts.
+
 **Techies Global** · Senior Business Development Manager · *current*<br>
 Previously at Cyngro, from November 2023.
-
-**BookVillage** · Support Manager / Automation Engineer · *remote, about 6 months, 2025 to 2026*<br>
-Matched subscription exports against tracking sheets to find cancellations, removed duplicate records, and audited book promotions for conflicts.
 
 ## Languages
 
@@ -114,4 +112,4 @@ This semester: Data Mining, System and Network Administration, and the final yea
 
 <a href="mailto:ali.sheikh.dev@gmail.com"><img src="assets/footer.svg" width="100%" alt="Let's build something. ali.sheikh.dev@gmail.com"></a>
 
-Have a role or a project in mind? **[Email me](mailto:ali.sheikh.dev@gmail.com)** or message me on **[LinkedIn](https://www.linkedin.com/in/muhammadalisheikhbd)**.
+Want to build something together? **[Email me](mailto:ali.sheikh.dev@gmail.com)** or message me on **[LinkedIn](https://www.linkedin.com/in/muhammadalisheikhbd)**.
