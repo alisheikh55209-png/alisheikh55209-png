@@ -18,7 +18,7 @@ I am looking for a **software engineering internship** or a **backend, full-stac
 
 | You need someone who can | Where I have done it |
 |---|---|
-| **Build a product end to end** | [IncidentLenz](#final-year-project-incidentlenz): a Flutter app for web and Android, a FastAPI service and a PostgreSQL database |
+| **Build a product end to end** | [IncidentLenz](#final-year-project-incidentlenz): a Flutter app for web and Android, a FastAPI service and a PostgreSQL database, in a team of two |
 | **Apply machine learning honestly** | Two models compared with a simple baseline on locked test data, with the harder cases reported separately |
 | **Run and secure Linux systems** | A [server health monitor](https://github.com/alisheikh55209-png/sna-monitor) with 24 automated tests, and [security hardening](https://github.com/alisheikh55209-png/MultiSite-HA-Platform/blob/main/SECURITY.md) for a Kubernetes platform |
 | **Lead and review** | Led a [team of three](https://github.com/alisheikh55209-png/itpm-project-portfolio) through branches, pull requests and merge conflicts |
