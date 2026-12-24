@@ -6,13 +6,23 @@
 [![Email](https://img.shields.io/badge/Email-16A6A3?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ali.sheikh.dev@gmail.com)
 [![Repositories](https://img.shields.io/badge/Repositories-173B65?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alisheikh55209-png?tab=repositories)
 
-**[Final year project](#final-year-project-incidentlenz)** &nbsp;·&nbsp; **[Languages](#languages)** &nbsp;·&nbsp; **[Tools](#tools)** &nbsp;·&nbsp; **[Projects](#more-projects)** &nbsp;·&nbsp; **[Experience](#experience)** &nbsp;·&nbsp; **[Education](#education)** &nbsp;·&nbsp; **[Contact](#contact)**
+**[What I bring](#what-i-bring)** &nbsp;·&nbsp; **[Final year project](#final-year-project-incidentlenz)** &nbsp;·&nbsp; **[Projects](#more-projects)** &nbsp;·&nbsp; **[Experience](#experience)** &nbsp;·&nbsp; **[Skills](#languages)** &nbsp;·&nbsp; **[Contact](#contact)**
 
 </div>
 
-I build web and mobile applications from the database up, and lately the machine learning inside them. I am a final-year BS Information Engineering Technology student at the University of Lahore. Alongside my studies I work in business development.
+**I build complete products: the app, the API, the database and the machine learning behind them.** I am a final-year BS Information Engineering Technology student at the University of Lahore, and I work in business development alongside my degree.
 
-**Now:** building IncidentLenz, my final year project. **Open to:** software engineering internships, and backend, full-stack or applied AI roles.
+I am looking for a **software engineering internship** or a **backend, full-stack or applied AI role**.
+
+## What I bring
+
+| You need someone who can | Where I have done it |
+|---|---|
+| **Build a product end to end** | [IncidentLenz](#final-year-project-incidentlenz): a Flutter app for web and Android, a FastAPI service and a PostgreSQL database |
+| **Apply machine learning honestly** | Two models compared with a simple baseline on locked test data, with the harder cases reported separately |
+| **Run and secure Linux systems** | A [server health monitor](https://github.com/alisheikh55209-png/sna-monitor) with 24 automated tests, and [security hardening](https://github.com/alisheikh55209-png/MultiSite-HA-Platform/blob/main/SECURITY.md) for a Kubernetes platform |
+| **Lead and review** | Led a [team of three](https://github.com/alisheikh55209-png/itpm-project-portfolio) through branches, pull requests and merge conflicts |
+| **Understand the business side** | Senior Business Development Manager at Techies Global |
 
 ## Final year project: IncidentLenz
 
@@ -41,25 +51,6 @@ The test data was locked before any tuning. On the harder part of it, log sequen
 
 <sub>Screenshots use test data. Team of two, in active development. The repository is private for now.</sub>
 
-## Languages
-
-<img src="assets/languages.svg" width="100%" alt="Python, TypeScript, JavaScript, Dart, SQL, C++, Bash, HTML and CSS">
-
-I speak English, Urdu and Punjabi.
-
-## Tools
-
-<img src="assets/tools.svg" width="100%" alt="A moving list of the frameworks, databases and tools I use">
-
-| Area | Tools |
-|---|---|
-| **Backend** | FastAPI · Django · Flask · REST APIs · token authentication |
-| **Web and mobile** | React · Next.js · Tailwind CSS · Flutter |
-| **Data and AI** | scikit-learn · PyTorch · TensorFlow/Keras · pandas · LLM integration |
-| **Databases** | PostgreSQL · Supabase · MySQL |
-| **Systems** | Linux · Git · K3s/Kubernetes · UFW · Fail2ban |
-| **Learning** | AWS · Docker · MongoDB · threat modeling |
-
 ## More projects
 
 | Project | What it does | Built with |
@@ -78,6 +69,25 @@ Previously at Cyngro, from November 2023.
 
 **BookVillage** · Support Manager / Automation Engineer · *remote, about 6 months, 2025 to 2026*<br>
 Matched subscription exports against tracking sheets to find cancellations, removed duplicate records, and audited book promotions for conflicts.
+
+## Languages
+
+<img src="assets/languages.svg" width="100%" alt="Python, TypeScript, JavaScript, Dart, SQL, C++, Bash, HTML and CSS">
+
+I speak English, Urdu and Punjabi.
+
+## Tools
+
+<img src="assets/tools.svg" width="100%" alt="A moving list of the frameworks, databases and tools I use">
+
+| Area | Tools |
+|---|---|
+| **Backend** | FastAPI · Django · Flask · REST APIs · token authentication |
+| **Web and mobile** | React · Next.js · Tailwind CSS · Flutter |
+| **Data and AI** | scikit-learn · PyTorch · TensorFlow/Keras · pandas · LLM integration |
+| **Databases** | PostgreSQL · Supabase · MySQL |
+| **Systems** | Linux · Git · K3s/Kubernetes · UFW · Fail2ban |
+| **Learning** | AWS · Docker · MongoDB · threat modeling |
 
 ## Education
 
@@ -104,4 +114,4 @@ This semester: Data Mining, System and Network Administration, and the final yea
 
 <a href="mailto:ali.sheikh.dev@gmail.com"><img src="assets/footer.svg" width="100%" alt="Let's build something. ali.sheikh.dev@gmail.com"></a>
 
-Hiring, or building something in this area? Email me or message me on **[LinkedIn](https://www.linkedin.com/in/muhammadalisheikhbd)**.
+Have a role or a project in mind? **[Email me](mailto:ali.sheikh.dev@gmail.com)** or message me on **[LinkedIn](https://www.linkedin.com/in/muhammadalisheikhbd)**.
