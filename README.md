@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Muhammad Ali Sheikh. Full-stack and AI developer. Lahore, Pakistan.">
-</picture>
+<img src="assets/hero.svg" width="100%" alt="Muhammad Ali Sheikh. Full-stack and AI developer. Lahore, Pakistan.">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/muhammadalisheikhbd)
 [![Email](https://img.shields.io/badge/Email-16A6A3?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ali.sheikh.dev@gmail.com)
@@ -21,12 +18,11 @@ I build web and mobile applications from the database up, and lately the machine
 
 **AI based software log anomaly detection and incident response system**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/incidentlenz-dark.svg">
-  <img src="assets/incidentlenz-light.svg" width="100%" alt="How IncidentLenz works: upload, parse, score, recommend, decide">
-</picture>
+<img src="assets/incidentlenz-app.svg" width="100%" alt="The IncidentLenz dashboard on the web and the app on a phone">
 
 When software fails, the evidence is buried in the logs. IncidentLenz reads a log file, finds the unusual blocks, and recommends one first action for each, with the reason. A developer makes every decision, and the system never runs a command on a server.
+
+<img src="assets/incidentlenz-flow.svg" width="100%" alt="How IncidentLenz works: upload, parse, score, recommend, decide">
 
 | Part | What I am building it with |
 |---|---|
@@ -37,23 +33,23 @@ When software fails, the evidence is buried in the logs. IncidentLenz reads a lo
 | **Recommendation** | A rule table gives the official action. A language model can add an independent second opinion |
 | **Data** | PostgreSQL with row level security and a stored history of every decision |
 
-<sub>Team of two, in active development. The repository is private for now.</sub>
+### Results
+
+<img src="assets/incidentlenz-results.svg" width="100%" alt="F1 on locked test data: keyword baseline 0.146, LSTM 0.997, random forest 0.998">
+
+The test data was locked before any tuning. On the harder part of it, log sequences that never appear in training, the random forest scores **0.993** and the LSTM **0.986**. These results are for one benchmark log format.
+
+<sub>Screenshots use test data. Team of two, in active development. The repository is private for now.</sub>
 
 ## Languages
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
-  <img src="assets/languages-light.svg" width="100%" alt="Python, TypeScript, JavaScript, Dart, SQL, C++, Bash, HTML and CSS">
-</picture>
+<img src="assets/languages.svg" width="100%" alt="Python, TypeScript, JavaScript, Dart, SQL, C++, Bash, HTML and CSS">
 
 I speak English, Urdu and Punjabi.
 
 ## Tools
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg">
-  <img src="assets/tools-light.svg" width="100%" alt="A moving list of the frameworks, databases and tools I use">
-</picture>
+<img src="assets/tools.svg" width="100%" alt="A moving list of the frameworks, databases and tools I use">
 
 | Area | Tools |
 |---|---|
@@ -106,4 +102,6 @@ This semester: Data Mining, System and Network Administration, and the final yea
 
 ## Contact
 
-Hiring, or building something in this area? Write to **[ali.sheikh.dev@gmail.com](mailto:ali.sheikh.dev@gmail.com)** or message me on **[LinkedIn](https://www.linkedin.com/in/muhammadalisheikhbd)**.
+<a href="mailto:ali.sheikh.dev@gmail.com"><img src="assets/footer.svg" width="100%" alt="Let's build something. ali.sheikh.dev@gmail.com"></a>
+
+Hiring, or building something in this area? Email me or message me on **[LinkedIn](https://www.linkedin.com/in/muhammadalisheikhbd)**.
