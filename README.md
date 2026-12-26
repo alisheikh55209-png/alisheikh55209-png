@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a3a5c,100:2f81f7&height=200&section=header&text=Muhammad%20Ali%20Sheikh&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%26%20AI%20Developer%20%7C%20Backend%20Systems%20%7C%20Builder&descAlignY=58&descSize=16&descColor=a0c4f8" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a3a5c,100:2f81f7&height=200&section=header&text=Muhammad%20Ali%20Sheikh&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20and%20AI%20Developer%20%7C%20Backend%20Systems%20%7C%20Builder&descAlignY=58&descSize=16&descColor=a0c4f8" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=2F81F7&center=true&vCenter=true&width=600&height=45&lines=Building+IncidentLenz+%E2%80%94+AI+log+anomaly+detection;Engineering+scalable+backend+systems;Writing+code+that+survives+production;DSA+%7C+Clean+Architecture+%7C+Cloud+Design;Python+%7C+FastAPI+%7C+Flutter+%7C+React+%7C+PostgreSQL)](https://git.io/typing-svg)
 
@@ -132,8 +132,7 @@ hosting    : Render · first load can take about a minute
 | Role | Company | Period |
 |---|---|---|
 | ⚙️ Automation Engineer / Support Manager | BookVillage, remote | 2025 to 2026, about 6 months |
-| 💼 Senior Business Development Manager | Techies Global | Current |
-| 💼 Earlier position | Cyngro | From Nov 2023 |
+| 💼 Senior Business Development Manager | Techies Global, earlier at Cyngro | Nov 2023 to present |
 
 </div>
 
