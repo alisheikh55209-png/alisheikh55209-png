@@ -112,6 +112,9 @@ status      : Final year · Building IncidentLenz
 | 📱 Mobile Application Development | Cross-Platform Systems | ✅ Completed |
 | 🖥️ Advanced Frontend Development | Component Architecture | ✅ Completed |
 | ⚙️ Advanced Backend Development | APIs, Server Design | ✅ Completed |
+| ☁️ Cloud Computing | Distributed Architecture | ✅ Completed |
+| 🔐 Cyber Security | Threat Modeling, Secure Design | ✅ Completed |
+| 📝 Technical & Business Communication | Engineering Documentation | ✅ Completed |
 
 </div>
 
@@ -209,8 +212,7 @@ hosting    : Render · first load can take about a minute
 | Role | Company | Period |
 |---|---|---|
 | ⚙️ Automation Engineer / Support Manager | BookVillage (remote) | 2025 – 2026, about 6 months |
-| 💼 Senior Business Development Manager | Techies Global | Current |
-| 💼 Business Development | Cyngro | From Nov 2023 |
+| 💼 Senior Business Development Manager | Techies Global (previously Cyngro, from Nov 2023) | Current |
 
 </div>
 
