@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Muhammad Ali Sheikh. Full-stack and AI developer. Lahore, Pakistan.">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-3d-still.webp">
+  <img src="assets/hero-3d.webp" width="100%" alt="Muhammad Ali Sheikh. Full-stack and AI developer. Lahore, Pakistan.">
+</picture>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/muhammadalisheikhbd)
 [![Live app](https://img.shields.io/badge/Live%20app-2563EB?style=for-the-badge)](https://incidentlenz-app.onrender.com)
@@ -27,18 +30,24 @@
 
 **AI based software log anomaly detection and incident response system**
 
-<a href="https://incidentlenz-app.onrender.com"><img src="assets/incidentlenz-app.svg" width="100%" alt="The IncidentLenz dashboard on the web and the app on a phone"></a>
+<a href="https://incidentlenz-app.onrender.com"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/incidentlenz-app-3d-still.webp">
+  <img src="assets/incidentlenz-app-3d.webp" width="100%" alt="The IncidentLenz dashboard on the web and the app on a phone">
+</picture></a>
 
-**[Open the live app](https://incidentlenz-app.onrender.com)**. Anyone can request an account, and an administrator approves it.
+**[Open the live app](https://incidentlenz-app.onrender.com)**. Anyone can request an account, and an administrator approves it. The free server sleeps when idle, so the first request can take about a minute.
 
 When software fails, the evidence is buried in the logs. IncidentLenz reads a log file, finds the unusual blocks, and recommends one first action for each, with the reason. A developer makes every decision, and the system never runs a command on a server.
 
-<img src="assets/incidentlenz-flow.svg" width="100%" alt="How IncidentLenz works: upload, parse, score, recommend, decide">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/incidentlenz-flow-3d-still.webp">
+  <img src="assets/incidentlenz-flow-3d.webp" width="100%" alt="How IncidentLenz works: upload, parse, score, recommend, decide">
+</picture>
 
-| Part | What I am building it with |
+| Part | How it is built |
 |---|---|
 | **App** | Flutter for web and Android: dashboard, incidents, log search, analytics |
-| **API** | FastAPI with token sign-in, Argon2 password hashes and accounts that an administrator approves |
+| **API** | FastAPI with token sign-in, Argon2 password hashes, accounts that an administrator approves, password reset codes and automatic emails |
 | **Detection** | Drain log templates, then a random forest and an LSTM compared with keyword baselines |
 | **Explanation** | Shows which log templates raised a score, so a result can be checked |
 | **Recommendation** | A rule table gives the official action. A language model can add an independent second opinion |
@@ -81,7 +90,10 @@ Previously at Cyngro, from November 2023.
 
 ## Languages
 
-<img src="assets/languages.svg" width="100%" alt="Python, TypeScript, JavaScript, Dart, SQL, C++, Bash, HTML and CSS">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/languages-3d-still.webp">
+  <img src="assets/languages-3d.webp" width="100%" alt="Python, TypeScript, JavaScript, Dart, SQL, C++, Bash, HTML and CSS">
+</picture>
 
 I speak English, Urdu and Punjabi.
 
