@@ -30,10 +30,9 @@
 
 **AI based software log anomaly detection and incident response system**
 
-<a href="https://incidentlenz-app.onrender.com"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/incidentlenz-app-3d-still.webp">
-  <img src="assets/incidentlenz-app-3d.webp" width="100%" alt="The IncidentLenz dashboard on the web and the app on a phone">
-</picture></a>
+<p>
+  <a href="https://incidentlenz-app.onrender.com"><img src="assets/incidentlenz-app-3d.webp" width="100%" alt="The IncidentLenz dashboard on the web and the app on a phone"></a>
+</p>
 
 **[Open the live app](https://incidentlenz-app.onrender.com)**. Anyone can request an account, and an administrator approves it. The free server sleeps when idle, so the first request can take about a minute.
 
